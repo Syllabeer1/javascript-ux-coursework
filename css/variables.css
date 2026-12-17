@@ -1,0 +1,16 @@
+
+:root {
+    --background-color: #F1EFE5;
+    --surface-color: #FAF9F2;
+    --text-color: #3E4335;
+    --heading-color: #303529;
+    --accent-color: #858C68;
+    --highlight-color: #EFFF74;
+    --border-color: #DEDDCE;
+    --menu-background: #FAF9F2;
+    --menu-text: #3E4335;
+    --footer-color: #3E4335;
+    --footer-text: #F1EFE5;
+    --header-background: #DDE0CC;
+    --primary-color: #858C68;
+}

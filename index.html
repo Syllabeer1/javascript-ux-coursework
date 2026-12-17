@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>webshop</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet" />
+
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link id="variables-style" rel="stylesheet" href="css/variables.css">
+
+    <script src="views/main.js" type="module" defer></script>
+    <script src="views/mode-selector.js" type="module" defer></script>
+    <script type="module" src="views/menu.js"></script>
+
+</head>
+
+<body class="site" data-page="home">
+    <div class="cart-content" id="cart-content">
+    <div class="cart-header">
+        <h3>Varukorg</h3>
+        <p class="close-cart" id="close-cart">x</p>
+    </div>
+
+    <div class="cart-products" id="cart-products"></div>
+
+    <a class="button" href="order.html">
+        <span class="button-icon">🛒</span>
+        <span>Beställ</span>
+        <span class="button-arrow">→</span>
+    </a>
+</div>
+
+    
+
+<header class="header">
+    <div class="theme-selector">
+        <label for="mode">Välj tema:</label>
+        <select id="mode">
+            <option value="css/variables.css">Light</option>
+            <option value="css/variables-dark.css">Dark</option>
+        </select>
+    </div>
+
+    <h1>Kaspers vinylbazaar</h1>
+
+    <div class="right">
+        <div class="cart" id="cart">
+            🛒
+            <span class="cart-count" id="cart-count">0</span>
+        </div>
+
+        <nav id="navmenu"></nav>
+    </div>
+</header>
+    <div class="hero">
+    <img src="assets/Heroimage.webp" alt="hero banner showing records" />
+</div>
+  <main class="container">
+    <h1>webshoppen</h1>
+    <div class="product-list" id="product-list"></div>
+
+
+       <chat-window>
+       </chat-window>
+
+</main>
+    <footer class="footer">
+        <p>footer</p>
+    </footer>
+</body>
+</html>

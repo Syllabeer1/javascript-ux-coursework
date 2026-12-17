@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>webshop</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet" />
+
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link id="variables-style" rel="stylesheet" href="css/variables.css">
+
+    <script src="views/mode-selector.js" type="module" defer></script>
+    <script type="module" src="views/menu.js"></script>
+    <script src="views/category.js" type="module" defer></script>
+
+
+</head>
+<body class="site" data-page="category">
+
+    <header class="header">
+        <div class="theme-selector">
+            <label for="mode">Välj tema:</label>
+         <select id="mode">
+    <option value="css/hardrock.css">Light</option>
+    <option value="css/hardrock-dark.css">Dark</option>
+</select>
+</div>
+        <h1>Kaspers Vinylbazaar</h1>
+<nav id = "navmenu"> </nav>
+    </header>
+    <div class="hero">
+    <img src="assets/heroimagemetal.webp" alt="hero banner showing records" />
+</div>
+  <main class="container">
+    <h1>NYTT FRÅN DEN TYNGRE, UNDRE OCH GRYMMARE VÄRLDEN!</h1>
+    <div class="product-list" id="product-list"></div>
+</main>
+    <footer class="footer">
+        <p>footer</p>
+    </footer>
+</body>
+</html>
